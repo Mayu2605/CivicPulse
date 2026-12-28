@@ -1,0 +1,37 @@
+CivicPulse – Findings Report
+1. Executive Summary – Answer to the Client's Question
+[State clearly whether rural consumers wait longer than the permitted standard, which subdivisions are affected, and whether the rural–urban gap is widening. Support the answer with verified figures.]
+2. Scope and Data
+Reporting period: November 2025 – October 2026
+Data source: VUVL monthly docket files
+Exclusions: Billing, new connections and TEST records
+3. Rural and Urban Restoration Performance
+[Compare restoration time and percentage within standard.]
+4. Subdivision-wise Performance
+[Identify subdivisions with the highest delays.]
+5. Rural–Urban Performance Trend
+[Explain whether the gap is widening or narrowing over time.]
+6. Weekly Docket Position
+Brought Forward
+Logged
+Closed
+Pending
+Beyond Standard
+Remarks / Feeder Faults
+7. Monthly Standards of Performance Statement
+Nature of Complaint
+Received
+Within Standard
+Late
+Pending
+% Within Standard
+8. Charts and Visual Evidence
+[Include no more than six charts.]
+9. Limitations and Confidence
+[Explain data quality issues and limitations affecting the findings.]
+10. Recommendations
+[Recommendation 1]
+[Recommendation 2]
+[Recommendation 3]
+11. Query References
+[List the stored SQL queries or dashboard measures supporting every reported number.]
