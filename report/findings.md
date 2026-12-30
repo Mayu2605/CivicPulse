@@ -80,3 +80,31 @@ VUVL should regularly monitor subdivision-wise service performance and take corr
 ### Subdivision-wise SLA Performance
 The analysis shows that SAONER recorded 141 missed SLA cases out of 162 complaints, followed by UMRED with 114 missed cases out of 130 complaints. SITABULDI recorded 103 missed cases out of 166 complaints.
 These subdivisions require priority attention to improve complaint resolution performance.
+
+
+Monthly SoP Results – November 2025
+
+Rural Performance
+
+No Supply: Total 207 | Met 142 | Breached 44
+Line Snapped: Total 7 | Met 3 | Breached 3
+Meter: Total 22 | Met 19 | Breached 2
+Street Light: Total 10 | Met 6 | Breached 4
+Transformer: Total 10 | Met 3 | Breached 7
+Voltage: Total 45 | Met 37 | Breached 4
+
+Urban Performance
+
+No Supply: Total 957 | Met 387 | Breached 463
+Line Snapped: Total 53 | Met 22 | Breached 27
+Meter: Total 143 | Met 97 | Breached 32
+Street Light: Total 36 | Met 21 | Breached 13
+Transformer: Total 60 | Met 30 | Breached 26
+Voltage: Total 210 | Met 174 | Breached 9
+
+Key Findings:
+No Supply had the highest complaint volume in both areas.
+Urban No Supply recorded 463 SoP breaches.
+Rural Transformer recorded 7 breaches out of 10 complaints.
+
+Note: Dockets without valid closure duration or an applicable target are excluded from SoP met/breached counts.
