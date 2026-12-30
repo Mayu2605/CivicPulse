@@ -39,3 +39,12 @@ Recommendations
 Rural subdivisions should be monitored closely because 50 dockets did not meet the service standard.
 Unallocated dockets should be reviewed and corrected to improve data quality and accurate reporting.
 VUVL should regularly monitor subdivision-wise service performance and take corrective action where delays are high.
+## Charts
+
+### Chart 1: Total Dockets by Area
+
+| Area | Total Dockets |
+|---|---:|
+| Rural | 266 |
+| Unallocated | 32 |
+| Urban | 738 |
