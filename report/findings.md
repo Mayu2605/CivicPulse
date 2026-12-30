@@ -34,30 +34,36 @@ Unallocated records were reported separately because their subdivision informati
 [Recommendation 1]
 [Recommendation 2]
 [Recommendation 3]
+
 11. Query References
-[List the stored SQL queries or dashboard measures supporting every reported number.]
+The following SQL files and DuckDB queries were used to support the analysis:
+1. SQL/dim_category.sql – Created the consumer category dimension.
+2. SQL/fact_dockets.sql – Created the cleaned docket fact table.
+3. SQL/daily_summary.sql – Generated daily subdivision-level summaries.
+4. DuckDB SLA analysis queries – Used to calculate total dockets, service standards met and missed, compliance rates, and subdivision-wise SLA performance.
+The findings are based on the available VUVL docket data for November 2025 to October 2026.
+
 Recommendations
 Rural subdivisions should be monitored closely because 50 dockets did not meet the service standard.
 Unallocated dockets should be reviewed and corrected to improve data quality and accurate reporting.
 VUVL should regularly monitor subdivision-wise service performance and take corrective action where delays are high.
+
 ## Charts
-
 ### Chart 1: Total Dockets by Area
-
 | Area | Total Dockets |
 |---|---:|
 | Rural | 266 |
 | Unallocated | 32 |
 | Urban | 738 |
-### Chart 2: Service Standard Met vs Missed by Area
 
+### Chart 2: Service Standard Met vs Missed by Area
 | Area | Met | Missed |
 |---|---:|---:|
 | Rural | 216 | 50 |
 | Unallocated | 12 | 20 |
 | Urban | 341 | 397 |
-### Chart 3: Service Standard Compliance Rate
 
+### Chart 3: Service Standard Compliance Rate
 | Area | Compliance Rate |
 |---|---:|
 | Rural | 81.2% |
@@ -65,7 +71,5 @@ VUVL should regularly monitor subdivision-wise service performance and take corr
 | Urban | 46.2% |
 
 ### Subdivision-wise SLA Performance
-
 The analysis shows that SAONER recorded 141 missed SLA cases out of 162 complaints, followed by UMRED with 114 missed cases out of 130 complaints. SITABULDI recorded 103 missed cases out of 166 complaints.
-
 These subdivisions require priority attention to improve complaint resolution performance.
