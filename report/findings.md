@@ -1,16 +1,20 @@
 CivicPulse – Findings Report
+
 1. Executive Summary – Answer to the Client's Question
 Rural consumers did not consistently meet the permitted 24-hour restoration standard. In the analysed docket data, 50 out of 266 rural dockets were beyond the standard. Urban consumers had 397 out of 738 dockets beyond the 4-hour standard. Unallocated dockets also showed poor performance, with 20 out of 32 beyond standard. These results indicate service delays in both rural and urban areas. A widening or narrowing rural–urban gap cannot be confirmed without verified monthly trend figures.
+
 2. Scope and Data
 Reporting period: November 2025 – October 2026
 Data source: VUVL monthly docket files
 Exclusions: Billing, new connections and TEST records
+
 3. Rural and Urban Restoration Performance
 [Compare restoration time and percentage within standard.]
 4. Subdivision-wise Performance
 [Identify subdivisions with the highest delays.]
 5. Rural–Urban Performance Trend
 [Explain whether the gap is widening or narrowing over time.]
+
 6. Weekly Docket Position
 Week: 3 November – 9 November 2025
 Subdivision  Brought Forward  Logged  Closed  Pending  Pending Beyond Standard
@@ -25,24 +29,23 @@ Manewada      7                30       18       19      18
 Nandanvan     7                40       35       12      12
 
 Remarks / Feeder Faults
-8. Monthly Standards of Performance Statement
-Nature of Complaint
-Received
-Within Standard
-Late
-Pending
-% Within Standard
-9. Charts and Visual Evidence
+
+7. Monthly Standards of Performance Statement
+Nature of Complaint  Received  Within Standard  Late  Pending   % Within Standard 
+
+8. Charts and Visual Evidence
 [Include no more than six charts.]
-10. Limitations and Confidence
+
+9. Limitations and Confidence
 The analysis is based on the available VUVL docket records from November 2025 to October 2026. Some records contained missing or inconsistent dates, blank subdivision names, and variations in complaint categories. Duplicate complaints and invalid TEST records were handled during data cleaning.
 Unallocated records were reported separately because their subdivision information was missing. The findings are based only on available and valid records. Therefore, results should be interpreted with these data quality limitations in mind.
-11. Recommendations
+
+10. Recommendations
 [Recommendation 1]
 [Recommendation 2]
 [Recommendation 3]
 
-12. Query References
+11. Query References
 The following SQL files and DuckDB queries were used to support the analysis:
 1. SQL/dim_category.sql – Created the consumer category dimension.
 2. SQL/fact_dockets.sql – Created the cleaned docket fact table.
@@ -50,7 +53,7 @@ The following SQL files and DuckDB queries were used to support the analysis:
 4. DuckDB SLA analysis queries – Used to calculate total dockets, service standards met and missed, compliance rates, and subdivision-wise SLA performance.
 The findings are based on the available VUVL docket data for November 2025 to October 2026.
 
-Recommendations
+### Recommendations
 Rural subdivisions should be monitored closely because 50 dockets did not meet the service standard.
 Unallocated dockets should be reviewed and corrected to improve data quality and accurate reporting.
 VUVL should regularly monitor subdivision-wise service performance and take corrective action where delays are high.
@@ -82,7 +85,7 @@ The analysis shows that SAONER recorded 141 missed SLA cases out of 162 complain
 These subdivisions require priority attention to improve complaint resolution performance.
 
 
-Monthly SoP Results – November 2025
+### Monthly SoP Results – November 2025
 
 Rural Performance
 
