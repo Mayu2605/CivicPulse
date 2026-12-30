@@ -9,11 +9,21 @@ Data source: VUVL monthly docket files
 Exclusions: Billing, new connections and TEST records
 
 3. Rural and Urban Restoration Performance
-[Compare restoration time and percentage within standard.]
+Rural areas recorded 266 dockets, of which 216 met the applicable service standard and 50 breached it. The compliance rate was 81.2%.
+Urban areas recorded 738 dockets, of which 341 met the applicable service standard and 397 breached it. The compliance rate was 46.2%.
+Unallocated dockets recorded 32 complaints, with 12 meeting the standard and 20 breaching it. The compliance rate was 37.5%.
+Urban areas showed a higher number of service standard breaches than rural areas.
+
 4. Subdivision-wise Performance
-[Identify subdivisions with the highest delays.]
+The subdivision-wise analysis identified the highest number of service standard breaches in the following areas:
+SAONER: 141 breaches out of 162 complaints.
+UMRED: 114 breaches out of 130 complaints.
+SITABULDI: 103 breaches out of 166 complaints.
+These subdivisions require priority attention to improve complaint resolution performance.
+
 5. Rural–Urban Performance Trend
-[Explain whether the gap is widening or narrowing over time.]
+The available overall results show that rural areas had an 81.2% service standard compliance rate, while urban areas had a 46.2% compliance rate.
+This indicates that urban areas performed less effectively than rural areas during the analysed period. However, the available verified monthly trend figures are not sufficient to confirm whether the rural–urban performance gap is widening or narrowing over time.
 
 6. Weekly Docket Position
 Week: 3 November – 9 November 2025
@@ -34,7 +44,11 @@ Remarks / Feeder Faults
 Nature of Complaint  Received  Within Standard  Late  Pending   % Within Standard 
 
 8. Charts and Visual Evidence
-[Include no more than six charts.]
+The following charts provide visual evidence of complaint volume, service standard performance and compliance across rural, urban and unallocated areas.
+Chart 1: Total Dockets by Area Shows the total number of complaints recorded in each service area.
+Chart 2: Service Standard Met vs Missed by Area Compares the number of complaints resolved within and beyond the applicable service standards.
+Chart 3: Service Standard Compliance Rate Highlights the percentage of complaints resolved within the applicable service standards.
+Additional Evidence: Subdivision-wise SLA Performance SAONER, UMRED and SITABULDI recorded the highest numbers of missed service standards in the analysed results.
 
 9. Limitations and Confidence
 The analysis is based on the available VUVL docket records from November 2025 to October 2026. Some records contained missing or inconsistent dates, blank subdivision names, and variations in complaint categories. Duplicate complaints and invalid TEST records were handled during data cleaning.
