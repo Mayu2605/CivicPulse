@@ -62,3 +62,9 @@ VUVL should regularly monitor subdivision-wise service performance and take corr
 | Rural | 81.2% |
 | Unallocated | 37.5% |
 | Urban | 46.2% |
+
+### Subdivision-wise SLA Performance
+
+The analysis shows that SAONER recorded 141 missed SLA cases out of 162 complaints, followed by UMRED with 114 missed cases out of 130 complaints. SITABULDI recorded 103 missed cases out of 166 complaints.
+
+These subdivisions require priority attention to improve complaint resolution performance.
