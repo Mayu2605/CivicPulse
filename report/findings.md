@@ -28,7 +28,8 @@ Pending
 8. Charts and Visual Evidence
 [Include no more than six charts.]
 9. Limitations and Confidence
-[Explain data quality issues and limitations affecting the findings.]
+The analysis is based on the available VUVL docket records from November 2025 to October 2026. Some records contained missing or inconsistent dates, blank subdivision names, and variations in complaint categories. Duplicate complaints and invalid TEST records were handled during data cleaning.
+Unallocated records were reported separately because their subdivision information was missing. The findings are based only on available and valid records. Therefore, results should be interpreted with these data quality limitations in mind.
 10. Recommendations
 [Recommendation 1]
 [Recommendation 2]
