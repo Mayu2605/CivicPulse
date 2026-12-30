@@ -55,3 +55,10 @@ VUVL should regularly monitor subdivision-wise service performance and take corr
 | Rural | 216 | 50 |
 | Unallocated | 12 | 20 |
 | Urban | 341 | 397 |
+### Chart 3: Service Standard Compliance Rate
+
+| Area | Compliance Rate |
+|---|---:|
+| Rural | 81.2% |
+| Unallocated | 37.5% |
+| Urban | 46.2% |
