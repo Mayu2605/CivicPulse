@@ -48,3 +48,10 @@ VUVL should regularly monitor subdivision-wise service performance and take corr
 | Rural | 266 |
 | Unallocated | 32 |
 | Urban | 738 |
+### Chart 2: Service Standard Met vs Missed by Area
+
+| Area | Met | Missed |
+|---|---:|---:|
+| Rural | 216 | 50 |
+| Unallocated | 12 | 20 |
+| Urban | 341 | 397 |
