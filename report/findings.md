@@ -12,30 +12,37 @@ Exclusions: Billing, new connections and TEST records
 5. Rural–Urban Performance Trend
 [Explain whether the gap is widening or narrowing over time.]
 6. Weekly Docket Position
-Brought Forward
-Logged
-Closed
-Pending
-Beyond Standard
+Week: 3 November – 9 November 2025
+Subdivision  Brought Forward  Logged  Closed  Pending  Pending Beyond Standard
+Butibori      7                21       18      10       8
+Dharampeth    4                36       31       9       8
+Gandhibagh    3                35       30       8       8
+Hingna        5                36       30       11      9
+Kamptee       4                39       25       18      15
+Katol         5                24       14       15      14
+Mahal         6                44       33       17      16
+Manewada      7                30       18       19      18
+Nandanvan     7                40       35       12      12
+
 Remarks / Feeder Faults
-7. Monthly Standards of Performance Statement
+8. Monthly Standards of Performance Statement
 Nature of Complaint
 Received
 Within Standard
 Late
 Pending
 % Within Standard
-8. Charts and Visual Evidence
+9. Charts and Visual Evidence
 [Include no more than six charts.]
-9. Limitations and Confidence
+10. Limitations and Confidence
 The analysis is based on the available VUVL docket records from November 2025 to October 2026. Some records contained missing or inconsistent dates, blank subdivision names, and variations in complaint categories. Duplicate complaints and invalid TEST records were handled during data cleaning.
 Unallocated records were reported separately because their subdivision information was missing. The findings are based only on available and valid records. Therefore, results should be interpreted with these data quality limitations in mind.
-10. Recommendations
+11. Recommendations
 [Recommendation 1]
 [Recommendation 2]
 [Recommendation 3]
 
-11. Query References
+12. Query References
 The following SQL files and DuckDB queries were used to support the analysis:
 1. SQL/dim_category.sql – Created the consumer category dimension.
 2. SQL/fact_dockets.sql – Created the cleaned docket fact table.
