@@ -49,6 +49,13 @@ Chart 1: Total Dockets by Area Shows the total number of complaints recorded in 
 Chart 2: Service Standard Met vs Missed by Area Compares the number of complaints resolved within and beyond the applicable service standards.
 Chart 3: Service Standard Compliance Rate Highlights the percentage of complaints resolved within the applicable service standards.
 Additional Evidence: Subdivision-wise SLA Performance SAONER, UMRED and SITABULDI recorded the highest numbers of missed service standards in the analysed results.
+## Visual Evidence
+### Area Performance
+[Area Performance](area%20performance.png)
+### Standard Compliance
+[Standard Compliance](Standard%20compliance.png)
+### Subdivision Performance
+[Subdivision Performance](Subdivision%20performance.png)
 
 9. Limitations and Confidence
 The analysis is based on the available VUVL docket records from November 2025 to October 2026. Some records contained missing or inconsistent dates, blank subdivision names, and variations in complaint categories. Duplicate complaints and invalid TEST records were handled during data cleaning.
