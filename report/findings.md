@@ -1,6 +1,6 @@
 CivicPulse – Findings Report
 1. Executive Summary – Answer to the Client's Question
-[State clearly whether rural consumers wait longer than the permitted standard, which subdivisions are affected, and whether the rural–urban gap is widening. Support the answer with verified figures.]
+Rural consumers did not consistently meet the permitted 24-hour restoration standard. In the analysed docket data, 50 out of 266 rural dockets were beyond the standard. Urban consumers had 397 out of 738 dockets beyond the 4-hour standard. Unallocated dockets also showed poor performance, with 20 out of 32 beyond standard. These results indicate service delays in both rural and urban areas. A widening or narrowing rural–urban gap cannot be confirmed without verified monthly trend figures.
 2. Scope and Data
 Reporting period: November 2025 – October 2026
 Data source: VUVL monthly docket files
